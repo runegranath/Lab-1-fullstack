@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lab: CSS-ramverk | Pro-version</title>
+  <link rel="stylesheet" href="src/input.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 text-slate-800 flex flex-col min-h-screen font-sans antialiased">
+
+  <!-- Navigering med mobilmeny-stöd -->
+  <nav class="bg-indigo-800 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="index.html" class="text-2xl font-bold tracking-tight hover:text-indigo-200 transition">🚀 CSS Lab Pro</a>
+      
+      <!-- Desktop-meny -->
+      <div class="hidden md:flex space-x-6 font-medium">
+        <a href="index.html" class="border-b-2 border-white pb-1">Start & Info</a>
+        <a href="tailwind-page.html" class="text-indigo-200 hover:text-white transition">Tailwind CSS</a>
+        <a href="bulma-page.html" class="text-indigo-200 hover:text-white transition">Bulma</a>
+      </div>
+
+      <!-- Mobilmeny-knapp -->
+      <button id="mobile-menu-btn" class="md:hidden focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+      </button>
+    </div>
+
+    <!-- Mobilmeny (Dold som standard) -->
+    <div id="mobile-menu" class="hidden md:hidden bg-indigo-900 pb-4 px-4 space-y-2">
+      <a href="index.html" class="block py-2 text-white font-bold">Start & Info</a>
+      <a href="tailwind-page.html" class="block py-2 text-indigo-300">Tailwind CSS</a>
+      <a href="bulma-page.html" class="block py-2 text-indigo-300">Bulma</a>
+    </div>
+  </nav>
+
+  <!-- Huvudinnehåll -->
+  <main class="max-w-4xl mx-auto px-4 py-10 flex-grow w-full">
+    <header class="mb-10 text-center">
+      <h1 class="text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Utvärdering av CSS-ramverk</h1>
+      <p class="text-lg text-slate-600">en jämförelse mellan Tailwind och Bulma.</p>
+    </header>
+    
+    <div class="grid md:grid-cols-2 gap-8 mb-10">
+      <section class="bg-white p-8 rounded-2xl shadow-sm border border-slate-100 hover:shadow-md transition">
+        <h2 class="text-2xl font-bold mb-4 text-indigo-800">Om uppgiften</h2>
+        <p class="mb-4 text-slate-600 leading-relaxed">
+          Syftet med denna laboration är att utforska och jämföra olika CSS-ramverk.
+        </p>
+        <p class="text-slate-600 leading-relaxed">
+          Jag har valt att utvärdera <strong>Tailwind CSS</strong> (ett utility-first ramverk) och <strong>Bulma</strong> (ett rent CSS-ramverk baserat på Flexbox).
+        </p>
+      </section>
+
+      <!-- Publiceringsavsnitt -->
+      <section class="bg-indigo-50 p-8 rounded-2xl shadow-sm border border-indigo-100 hover:shadow-md transition">
+        <h2 class="text-2xl font-bold mb-4 text-indigo-800">Publicering</h2>
+        <ul class="space-y-3 text-slate-700">
+          <li><strong class="text-indigo-900">Plattform:</strong> Microsoft Azure</li>
+          <li><strong class="text-indigo-900">Kodstöd:</strong> HTML/CSS/JS, Node, Python m.fl.</li>
+          <li><strong class="text-indigo-900">Kostnad:</strong> Gratis för statiska sidor.</li>
+          <li><strong class="text-indigo-900">Arbetssätt:</strong> Koden laddas upp till GitHub (git push). GitHub Actions / Azure känner av ändringen och bygger om sidan automatiskt på några sekunder.</li>
+        </ul>
+      </section>
+    </div>
+  </main>
+
+  <footer class="bg-slate-900 text-slate-400 py-6 text-center text-sm">
+    <p>Laboration CSS-ramverk &copy; 2026 | Byggd med ❤️ och Tailwind</p>
+  </footer>
+
+  <script>
+    // Enkel JS för mobilmenyn
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>

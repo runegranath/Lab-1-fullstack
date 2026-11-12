@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bulma CSS | Pro-version</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
+  <style>
+    /* Små anpassningar för att göra Bulma mer "pro" */
+    body { display: flex; min-height: 100vh; flex-direction: column; background-color: #f5f7fa; }
+    main { flex: 1; }
+    .box { border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border: 1px solid #ededed; }
+  </style>
+</head>
+<body>
+
+  <!-- Bulma Navbar med JavaScript för mobil -->
+  <nav class="navbar is-link has-shadow" role="navigation" aria-label="main navigation">
+    <div class="container">
+      <div class="navbar-brand">
+        <a class="navbar-item has-text-weight-bold is-size-5" href="bulma-page.html">Bulma Pro</a>
+        
+        <!-- Hamburgare för mobil -->
+        <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+          <span aria-hidden="true"></span>
+        </a>
+      </div>
+
+      <div id="navbarBasicExample" class="navbar-menu">
+        <div class="navbar-end">
+          <a href="index.html" class="navbar-item">Start & Info</a>
+          <a href="tailwind-page.html" class="navbar-item">Tailwind CSS</a>
+          <a href="bulma-page.html" class="navbar-item is-active has-text-weight-bold">Bulma</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main class="section pt-6">
+    <div class="container max-w-6xl">
+      
+      <!-- Hero -->
+      <div class="box has-background-white mb-6">
+        <div class="columns is-vcentered">
+          <div class="column">
+            <h1 class="title is-2 has-text-link">Bulma CSS</h1>
+            <p class="subtitle is-5 mt-2">Ett rent och läsbart CSS-ramverk baserat helt på Flexbox.</p>
+          </div>
+          <div class="column is-narrow">
+            <a href="https://bulma.io" target="_blank" class="button is-link is-medium">Officiell Webbplats &rarr;</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="columns">
+        <!-- Utvärdering -->
+        <div class="column is-4">
+          <div class="box">
+            <h2 class="title is-4">Upplevelse</h2>
+            <div class="notification is-success is-light">
+              <h3 class="has-text-weight-bold mb-2">Fördelar</h3>
+              <p>
+
+
+              </p>
+            </div>
+            <div class="notification is-warning is-light mt-4">
+              <h3 class="has-text-weight-bold mb-2">Nackdelar</h3>
+              <p>
+
+                
+              </p>
+            </div>
+          </div>
+
+          <!-- Formulär -->
+          <div class="box mt-6">
+            <h2 class="title is-4">Ny Medlem</h2>
+            <form>
+              <div class="field">
+                <label class="label">Namn</label>
+                <div class="control">
+                  <input class="input is-link" type="text" placeholder="För- och efternamn" required>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label">Avdelning</label>
+                <div class="control">
+                  <div class="select is-fullwidth is-link">
+                    <select>
+                      <option>Utveckling</option>
+                      <option>Design</option>
+                      <option>Ledning</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+              <div class="field">
+                <label class="label">Kommentar</label>
+                <div class="control">
+                  <textarea class="textarea is-link" rows="2" placeholder="Kort beskrivning..."></textarea>
+                </div>
+              </div>
+              <div class="field mt-4">
+                <label class="checkbox has-text-weight-medium">
+                  <input type="checkbox"> Har NDA-avtal
+                </label>
+              </div>
+              <div class="control mt-5">
+                <button class="button is-link is-fullwidth has-text-weight-bold" type="submit">Spara</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Tabell -->
+        <div class="column is-8">
+          <div class="box">
+            <h2 class="title is-4 mb-5">Personalregister</h2>
+            <div class="table-container">
+              <table class="table is-fullwidth is-hoverable is-striped">
+                <thead class="has-background-light">
+                  <tr>
+                    <th>ID</th>
+                    <th>Namn</th>
+                    <th>Avdelning</th>
+                    <th>Erfarenhet</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td class="has-text-grey">#001</td>
+                    <td class="has-text-weight-medium">Anna Svensson</td>
+                    <td>Utveckling</td>
+                    <td><span class="tag is-success is-light">Senior</span></td>
+                  </tr>
+                  <tr>
+                    <td class="has-text-grey">#002</td>
+                    <td class="has-text-weight-medium">Erik Karlsson</td>
+                    <td>Design</td>
+                    <td><span class="tag is-info is-light">Mid-level</span></td>
+                  </tr>
+                  <tr>
+                    <td class="has-text-grey">#003</td>
+                    <td class="has-text-weight-medium">Maria Lind</td>
+                    <td>Utveckling</td>
+                    <td><span class="tag is-success is-light">Senior</span></td>
+                  </tr>
+                  <tr>
+                    <td class="has-text-grey">#004</td>
+                    <td class="has-text-weight-medium">Devin Smith</td>
+                    <td>Ledning</td>
+                    <td><span class="tag is-warning is-light">Junior</span></td>
+                  </tr>
+                  <tr>
+                    <td class="has-text-grey">#005</td>
+                    <td class="has-text-weight-medium">Sara Nilsson</td>
+                    <td>Utveckling</td>
+                    <td><span class="tag is-success is-light">Senior</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer has-background-white border-top">
+    <div class="content has-text-centered">
+      <p class="has-text-grey"><strong>Bulma Pro</strong> | Laboration CSS-ramverk</p>
+    </div>
+  </footer>
+
+  <script>
+    // JS för Bulmas hamburgermeny
+    document.addEventListener('DOMContentLoaded', () => {
+      const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
+      $navbarBurgers.forEach( el => {
+        el.addEventListener('click', () => {
+          const target = el.dataset.target;
+          const $target = document.getElementById(target);
+          el.classList.toggle('is-active');
+          $target.classList.toggle('is-active');
+        });
+      });
+    });
+  </script>
+</body>
+</html>

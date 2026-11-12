@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tailwind CSS | Pro-version</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+ <!-- flexbox-layout i vertikal ledd som täcker minst hela skärmhöjden (pushar footern i botten) slate för färger -->
+<body class="bg-slate-100 text-slate-800 flex flex-col min-h-screen">
+
+  <nav class="bg-teal-700 text-white shadow-md sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <a href="tailwind-page.html" class="text-xl font-bold tracking-tight">Tailwind Pro</a>
+      <div class="hidden md:flex space-x-6">
+        <a href="index.html" class="text-teal-200 hover:text-white transition">Start & Info</a>
+        <a href="tailwind-page.html" class="border-b-2 border-white pb-1 font-medium">Tailwind CSS</a>
+        <a href="bulma-page.html" class="text-teal-200 hover:text-white transition">Bulma</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="max-w-5xl mx-auto px-4 py-10 flex-grow w-full space-y-10">
+    
+    <!-- Hero / Info -->
+    <header class="bg-white p-8 rounded-2xl shadow-sm border-l-4 border-teal-500 flex flex-col md:flex-row justify-between items-start md:items-center">
+      <div>
+        <h1 class="text-4xl font-extrabold text-slate-900 mb-2">Tailwind CSS</h1>
+        <p class="text-lg text-slate-500 max-w-2xl">Utility-first ramverk som ger dig fullständig frihet över designen direkt i HTML-koden.</p>
+      </div>
+      <a href="https://tailwindcss.com" target="_blank" class="mt-4 md:mt-0 inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-lg text-white bg-teal-600 hover:bg-teal-700 shadow-sm transition">
+        Officiell Webbplats &rarr;
+      </a>
+    </header>
+
+    <!-- Utvärdering -->
+    <section class="grid md:grid-cols-2 gap-6">
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <div class="flex items-center space-x-3 mb-4">
+          <div class="bg-green-100 p-2 rounded-full"><span class="text-xl">✅</span></div>
+          <h2 class="text-xl font-bold text-slate-900">Fördelar</h2>
+        </div>
+        <ul class="space-y-2 text-slate-600">
+          <li class="flex items-start"><span class="mr-2">•</span>  </li>
+          <li class="flex items-start"><span class="mr-2">•</span>  </li>
+          <li class="flex items-start"><span class="mr-2">•</span>  </li>
+        </ul>
+      </div>
+
+      <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-100">
+        <div class="flex items-center space-x-3 mb-4">
+          <div class="bg-red-100 p-2 rounded-full"><span class="text-xl">⚠️</span></div>
+          <h2 class="text-xl font-bold text-slate-900">Nackdelar & Upplevelse</h2>
+        </div>
+        <ul class="space-y-2 text-slate-600">
+          <li class="flex items-start"><span class="mr-2">•</span> </li>
+          <li class="flex items-start"><span class="mr-2">•</span> </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Tabell & Formulär Grid -->
+    <div class="grid lg:grid-cols-5 gap-8">
+      
+      <!-- Formulär -->
+      <section class="lg:col-span-2 bg-white p-6 rounded-2xl shadow-sm border border-slate-100 h-fit">
+        <h2 class="text-2xl font-bold mb-6 text-slate-900">Lägg till verktyg</h2>
+        <form class="space-y-5">
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Verktygsnamn</label>
+            <input type="text" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition" required>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Kategori</label>
+            <select class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition">
+              <option>Kodeditor</option>
+              <option>Versionshantering</option>
+              <option>DevOps</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-semibold text-slate-700 mb-1">Beskrivning</label>
+            <textarea rows="3" class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none transition"></textarea>
+          </div>
+          <div class="flex items-center">
+            <input type="checkbox" id="active-tw" class="w-5 h-5 text-teal-600 border-slate-300 rounded focus:ring-teal-500">
+            <label for="active-tw" class="ml-2 text-sm font-semibold text-slate-700">Markera som aktivt</label>
+          </div>
+          <button type="submit" class="w-full bg-teal-600 text-white font-bold py-3 px-4 rounded-lg hover:bg-teal-700 shadow-sm transition">Spara</button>
+        </form>
+      </section>
+
+      <!-- Tabell -->
+      <section class="lg:col-span-3 bg-white p-6 rounded-2xl shadow-sm border border-slate-100 overflow-hidden">
+        <h2 class="text-2xl font-bold mb-6 text-slate-900">Verktygsdatabas</h2>
+        <div class="overflow-x-auto">
+          <table class="min-w-full divide-y divide-slate-200 text-sm text-left">
+            <thead class="bg-slate-50">
+              <tr>
+                <th class="px-4 py-3 font-semibold text-slate-700 uppercase tracking-wider">ID</th>
+                <th class="px-4 py-3 font-semibold text-slate-700 uppercase tracking-wider">Namn</th>
+                <th class="px-4 py-3 font-semibold text-slate-700 uppercase tracking-wider">Kategori</th>
+                <th class="px-4 py-3 font-semibold text-slate-700 uppercase tracking-wider">Status</th>
+              </tr>
+            </thead>
+            <tbody class="bg-white divide-y divide-slate-200">
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3 text-slate-500">101</td>
+                <td class="px-4 py-3 font-medium text-slate-900">VS Code</td>
+                <td class="px-4 py-3 text-slate-500">Kodeditor</td>
+                <td class="px-4 py-3"><span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800">Aktiv</span></td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3 text-slate-500">102</td>
+                <td class="px-4 py-3 font-medium text-slate-900">Figma</td>
+                <td class="px-4 py-3 text-slate-500">Design</td>
+                <td class="px-4 py-3"><span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800">Aktiv</span></td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3 text-slate-500">103</td>
+                <td class="px-4 py-3 font-medium text-slate-900">Docker</td>
+                <td class="px-4 py-3 text-slate-500">DevOps</td>
+                <td class="px-4 py-3"><span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full bg-yellow-100 text-yellow-800">Testfas</span></td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3 text-slate-500">104</td>
+                <td class="px-4 py-3 font-medium text-slate-900">FileZilla</td>
+                <td class="px-4 py-3 text-slate-500">FTP</td>
+                <td class="px-4 py-3"><span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full bg-red-100 text-red-800">Föråldrad</span></td>
+              </tr>
+              <tr class="hover:bg-slate-50 transition">
+                <td class="px-4 py-3 text-slate-500">105</td>
+                <td class="px-4 py-3 font-medium text-slate-900">Git</td>
+                <td class="px-4 py-3 text-slate-500">Versionshantering</td>
+                <td class="px-4 py-3"><span class="inline-flex px-2 py-1 text-xs font-semibold rounded-full bg-green-100 text-green-800">Aktiv</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</body>
+</html>
