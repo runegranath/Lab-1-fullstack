@@ -52,7 +52,8 @@
           Syftet med denna laboration är att utforska och jämföra olika CSS-ramverk.
         </p>
         <p class="text-slate-600 leading-relaxed">
-          Jag har valt att utvärdera två rena CSS-ramverk med helt olika arbetssätt: Tailwind CSS (utility-first) och Bulma (komponentbaserat och byggt på Flexbox).
+          Jag har valt att utvärdera två rena CSS-ramverk med helt olika arbetssätt: Tailwind CSS (utility-first) och
+          Bulma (komponentbaserat och byggt på Flexbox).
         </p>
       </section>
 
@@ -60,11 +61,11 @@
       <section class="bg-indigo-50 p-8 rounded-2xl shadow-sm border border-indigo-100 hover:shadow-md transition">
         <h2 class="text-2xl font-bold mb-4 text-indigo-800">Publicering</h2>
         <ul class="space-y-3 text-slate-700">
-          <li><strong class="text-indigo-900">Plattform:</strong> Microsoft Azure</li>
-          <li><strong class="text-indigo-900">Kodstöd:</strong> HTML/CSS/JS, Node, Python m.fl.</li>
-          <li><strong class="text-indigo-900">Kostnad:</strong> Gratis för statiska sidor.</li>
-          <li><strong class="text-indigo-900">Arbetssätt:</strong> Koden laddas upp till GitHub (git push). GitHub
-            Actions / Azure känner av ändringen och bygger om sidan automatiskt på några sekunder.</li>
+          <li><strong class="text-indigo-900">Plattform:</strong> Github Pages</li>
+          <li><strong class="text-indigo-900">Kodstöd:</strong> Statiska filer (HTML, CSS, JS)</li>
+          <li><strong class="text-indigo-900">Kostnad:</strong> Helt gratis.</li>
+          <li><strong class="text-indigo-900">Arbetssätt:</strong> Koden laddas upp till ett repository (git push).
+            Inbyggda GitHub Actions känner av ändringen, bygger CSS-filen och publicerar sidan automatiskt.</li>
         </ul>
       </section>
     </div>
@@ -81,7 +82,8 @@
       <div class="px-4 py-2 -mx-3">
         <div class="mx-3">
           <span class="font-semibold text-emerald-500 dark:text-emerald-400">Success</span>
-          <p class="text-sm text-gray-600 dark:text-gray-200">Du gick till open source merakiui.com istället för tailwindui.com</p>
+          <p class="text-sm text-gray-600 dark:text-gray-200">Du gick till open source merakiui.com istället för
+            tailwindui.com</p>
         </div>
       </div>
     </div>
@@ -99,7 +101,8 @@
         </div>
 
         <button
-          class="p-1 transition-colors duration-300 transform rounded-md hover:bg-opacity-25 hover:bg-gray-600 focus:outline-none" id="close-alert-btn">
+          class="p-1 transition-colors duration-300 transform rounded-md hover:bg-opacity-25 hover:bg-gray-600 focus:outline-none"
+          id="close-alert-btn">
           <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M6 18L18 6M6 6L18 18" stroke="currentColor" stroke-width="2" stroke-linecap="round"
               stroke-linejoin="round" />
@@ -114,16 +117,16 @@
   </footer>
 
   <script>
-  // Enkel JS för mobilmenyn
-  document.getElementById('mobile-menu-btn').addEventListener('click', () => {
-    document.getElementById('mobile-menu').classList.toggle('hidden');
-  });
+    // Enkel JS för mobilmenyn
+    document.getElementById('mobile-menu-btn').addEventListener('click', () => {
+      document.getElementById('mobile-menu').classList.toggle('hidden');
+    });
 
-  // Stäng den nedre alerten vid klick på krysset
-  document.getElementById('close-alert-btn').addEventListener('click', () => {
-    document.getElementById('task-alert').classList.add('hidden');
-  });
-</script>
+    // Stäng den nedre alerten vid klick på krysset
+    document.getElementById('close-alert-btn').addEventListener('click', () => {
+      document.getElementById('task-alert').classList.add('hidden');
+    });
+  </script>
 </body>
 
 </html>
