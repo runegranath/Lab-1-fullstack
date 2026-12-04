@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="sv">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,11 +8,25 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bulma/0.9.4/css/bulma.min.css">
   <style>
     /* Små anpassningar för att göra Bulma mer "pro" */
-    body { display: flex; min-height: 100vh; flex-direction: column; background-color: #f5f7fa; }
-    main { flex: 1; }
-    .box { border-radius: 12px; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); border: 1px solid #ededed; }
+    body {
+      display: flex;
+      min-height: 100vh;
+      flex-direction: column;
+      background-color: #f5f7fa;
+    }
+
+    main {
+      flex: 1;
+    }
+
+    .box {
+      border-radius: 12px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      border: 1px solid #ededed;
+    }
   </style>
 </head>
+
 <body>
 
   <!-- Bulma Navbar med JavaScript för mobil -->
@@ -19,7 +34,7 @@
     <div class="container">
       <div class="navbar-brand">
         <a class="navbar-item has-text-weight-bold is-size-5" href="bulma-page.html">Bulma Pro</a>
-        
+
         <!-- Hamburgare för mobil -->
         <a role="button" class="navbar-burger" aria-label="menu" aria-expanded="false" data-target="navbarBasicExample">
           <span aria-hidden="true"></span>
@@ -40,19 +55,52 @@
 
   <main class="section pt-6">
     <div class="container max-w-6xl">
-      
+
       <!-- Hero -->
       <div class="box has-background-white mb-6">
         <div class="columns is-vcentered">
           <div class="column">
             <h1 class="title is-2 has-text-link">Bulma CSS</h1>
-            <p class="subtitle is-5 mt-2">Ett rent och läsbart CSS-ramverk baserat helt på Flexbox, kom som ett modernare alternativ till tradtionella css-ramverk som Bootstrap.</p>
+            <p class="subtitle is-5 mt-2">Ett rent och läsbart CSS-ramverk baserat helt på Flexbox, kom som ett
+              modernare alternativ till tradtionella css-ramverk som Bootstrap.</p>
           </div>
           <div class="column is-narrow">
             <a href="https://bulma.io" target="_blank" class="button is-link is-medium">Officiell Webbplats &rarr;</a>
           </div>
         </div>
       </div>
+
+      <!-- Reflektion -->
+      <section class="box has-background-white mb-6">
+        <div class="media pb-4 mb-4" style="border-bottom: 1px solid #ededed;">
+          <div class="media-left">
+            <span class="tag is-link is-light is-large is-rounded">💭</span>
+          </div>
+          <div class="media-content">
+            <h2 class="title is-4 mb-1">Min upplevelse</h2>
+          </div>
+        </div>
+
+        <div class="content has-text-grey-dark">
+          <h3 class="title is-5 mb-2">Arbetssättet med ramverk och skillnader</h3>
+          <p>
+            Att arbeta med Bulma kändes som en tydlig kontrast både mot vanlig CSS och Tailwind.
+            Eftersom Bulma bygger
+            på färdiga komponentklasser gick det väldigt snabbt att få upp en ren och
+            strukturerad layout utan att HTML-koden blev alltför svårläst.
+          </p>
+          <p>
+            Utmaningen uppstod när jag ville göra mer specifika designanpassningar utanför ramverkets standardutseende,
+            eftersom man då lättare känner sig låst till Bulmas färdiga mallar och behöver skriva egen CSS ovanpå för
+            att justera detaljer. Om man jämför med Tailwind för att t.ex. kunna specialdesigna en färg behövde du här
+            dela upp färgen i tre separata HSL-värden för att kunna byta den, medan du bara kunde ta en hex-kod med
+            @theme
+            i Tailwind. Så även om Bulma är väldigt lätt att komma igång med och ger en snabb och ren design, så är det
+            mer begränsat
+            när det gäller anpassningar.
+          </p>
+        </div>
+      </section>
 
       <div class="columns">
         <!-- Utvärdering -->
@@ -62,14 +110,17 @@
             <div class="notification is-success is-light">
               <h3 class="has-text-weight-bold mb-2">Fördelar</h3>
               <p>
-                Väldigt lättläst kod med färdiga komponenter och klasser. Snabbt att komma igång med och bra dokumentation. 
+                Väldigt lättläst kod med färdiga komponenter och klasser. Snabbt att komma igång med och bra
+                dokumentation.
 
               </p>
             </div>
             <div class="notification is-warning is-light mt-4">
               <h3 class="has-text-weight-bold mb-2">Nackdelar</h3>
               <p>
-                Mindre flexibilitet än Tailwind, då man är mer låst till de färdiga komponenterna. Mindre community och färre resurser än Tailwind då det är mindre populärt. Leder slutligen lätt till ett mer 'malligt' utseende.
+                Mindre flexibilitet än Tailwind, då man är mer låst till de färdiga komponenterna. Mindre community och
+                färre resurser än Tailwind då det är mindre populärt. Leder slutligen lätt till ett mer 'malligt'
+                utseende.
 
               </p>
             </div>
@@ -179,7 +230,7 @@
     // JS för Bulmas hamburgermeny
     document.addEventListener('DOMContentLoaded', () => {
       const $navbarBurgers = Array.prototype.slice.call(document.querySelectorAll('.navbar-burger'), 0);
-      $navbarBurgers.forEach( el => {
+      $navbarBurgers.forEach(el => {
         el.addEventListener('click', () => {
           const target = el.dataset.target;
           const $target = document.getElementById(target);
@@ -190,4 +241,5 @@
     });
   </script>
 </body>
+
 </html>
